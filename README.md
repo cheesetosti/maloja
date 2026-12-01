@@ -11,9 +11,6 @@ Simple self-hosted music scrobble database to create personal listening statisti
 
 ![screenshot](https://raw.githubusercontent.com/krateng/maloja/master/screenshot.png)
 
-You can check [my own Maloja page](https://maloja.krateng.ch) as an example instance.
-
-
 ## Table of Contents
 * [Features](#features)
 * [How to install](#how-to-install)
